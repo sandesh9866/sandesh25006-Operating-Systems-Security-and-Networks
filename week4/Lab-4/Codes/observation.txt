@@ -1,0 +1,2 @@
+The stack has the highest virtual address, while the Data/BSS area has lower addresses. The heap is located between the Data/BSS and Stack regions. The address difference between the Stack and Heap in this run is 0x7a0028c8befc.
+

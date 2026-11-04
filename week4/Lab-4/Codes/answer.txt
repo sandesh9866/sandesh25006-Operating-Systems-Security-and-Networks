@@ -1,0 +1,1 @@
+On a 64-bit system, sizeof(long) is usually 8 bytes because the processor uses larger memory addresses. On a 32-bit system, long is usually 4 bytes.

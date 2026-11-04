@@ -1,0 +1,21 @@
+# Compiled programs
+*.o
+*.out
+
+# Executable binaries
+task1
+task2
+task3
+task4
+task5
+hello
+control
+datatypes
+operators
+variables
+
+# Temporary editor files
+*.swp
+*~
+
+
