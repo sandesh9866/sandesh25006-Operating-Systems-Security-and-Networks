@@ -1,8 +1,9 @@
-# Compiled programs
+# Compiled C programs
 *.o
 *.out
+*.exe
 
-# Executable binaries
+# Compiled executables
 task1
 task2
 task3
@@ -13,9 +14,37 @@ control
 datatypes
 operators
 variables
+fork
+memory
+process
+function
+function2
+array
+1D_array
+2D_array
+additional
+string
+string2
+struct
+struct2
+scenario
+scenario1
+scenario2
+scenario3
+scenario4
+scenario5
+scenario6
+type1
+type2
+type3
+type4
+pcb_table
 
 # Temporary editor files
 *.swp
+*.swo
 *~
 
-
+# Python cache
+__pycache__/
+*.pyc
