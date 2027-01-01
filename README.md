@@ -1,58 +1,31 @@
-# Lab 3: Investigating Process Lifecycles and OS Interaction
+Operating System, Security and Networks
 
-## Introduction
+This repository contains my coursework, laboratory exercises, C programs, and practical implementations for the ST5003CMD Operating System, Security and Networks module.
 
-This lab demonstrates how Linux operating systems manage processes.
-The programs interact with the Linux kernel using system calls and
-process control mechanisms.
+Laboratory Work
+Throughout the laboratory sessions, I explored and practised different concepts of C programming, Linux operating systems, process management, memory management, and concurrency.
+Week 1 – Introduction to C Programming: Practised basic C programming, variables, data types, operators, and control statements.
+Week 3 – Process Management: Implemented C programs to understand process creation, process identification, process termination, and user input.
+Week 4 – Data Types and Memory: Explored C data types, memory usage, and basic memory-related concepts.
+Week 5 – Programming Practice: Completed practical exercises using different C programming structures and techniques.
+Week 9 – Processes and PCB: Practised process creation using fork(), functions, memory concepts, and Process Control Blocks (PCB).
+Week 10 – Arrays and Structures: Implemented one-dimensional and two-dimensional arrays, strings, and structures in C.
+Week 11 – Race Conditions: Explored race conditions and process synchronisation through different practical C programming scenarios.
 
-## Objectives
+Technologies Used
 
-- Understand process lifecycle in Linux
-- Learn PID and PPID concepts
-- Monitor running processes
-- Understand exit codes
-- Use standard input and output
+C Programming Language
+Linux / Ubuntu
+GCC Compiler
+Git and GitHub
 
-## Tasks Completed
+Student Information
 
-### Task 1: Long Running Process
+Name: Sandesh Shahi (250006)
+Batch: 38 AI
+Module: ST5003CMD Operating System, Security and Networks
+Programming Language: C
+Operating System: Linux / Ubuntu
 
-Created a process that runs for 30 seconds using sleep().
-The process was executed in the background and monitored using ps command.
-
-### Task 2: Process Identity
-
-Used:
-- getpid() to get Process ID
-- getppid() to get Parent Process ID
-
-### Task 3: Exit Codes
-
-Implemented return values:
-- 0 = Success
-- 1 = Failure
-
-Verified using echo $? command.
-
-### Task 4: Standard I/O
-
-Used scanf() for input and printf() for output.
-
-### Task 5: Conditional Execution
-
-Created a program that changes execution based on user choice
-and returns different exit codes.
-
-## Concepts Covered
-
-- Process lifecycle
-- PID and PPID
-- Background processes
-- Linux system calls
-- Exit status
-- Standard input/output
-
-## Author
-
-Sandesh
+Repository Purpose
+This repository documents my practical learning, programming exercises, and understanding of operating system concepts through hands-on laboratory activities.
