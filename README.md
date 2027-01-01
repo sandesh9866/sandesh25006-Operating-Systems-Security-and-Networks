@@ -34,7 +34,7 @@ Explored race conditions and process synchronisation through practical C program
 
 ## Student Information
 
-- **Name:** Your Name
+- **Name:** Sandesh Shahi(250006)
 - **Batch:** 38 AI
-- **Module:** ST5003CMD
+- **Module:** ST5003CMD Operating System,Security and Networks
 - **Operating System:** Linux / Ubuntu
